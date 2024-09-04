@@ -128,4 +128,8 @@ set system name-server '10.0.17.2'
 
 ## xubuntu-wan
 
+* Network Configuration
+
+![image](https://github.com/user-attachments/assets/a70eb32b-4077-49e8-b2ca-21a90adcebe0)
+
 ## web01
