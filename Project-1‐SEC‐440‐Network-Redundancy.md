@@ -141,9 +141,11 @@ set system name-server '10.0.17.2'
 
 * Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
 
-* Followed this guide to set up MFA for ssh and the other to make SEL
+* Followed this guide to set up MFA for ssh and the other to make SELinux
 
 [How To Set Up Multi-Factor Authentication for SSH on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8)
+
+[Dual factor SSH: Google Authenticator, SElinux, and CentOS](https://www.untrustedconnection.com/2013/06/dual-factor-ssh-google-authenticator.html)
 
 * Commands are; 
 1. `sudo yum search epel`
@@ -160,6 +162,22 @@ set system name-server '10.0.17.2'
 
 ![image](https://github.com/user-attachments/assets/8c9a96c7-93ac-48e4-a77e-db2f912ef445)
 
-6. Next run `nano /etc/pam.d/sshd` and add these lines to your file 
+6. Next run `nano /etc/pam.d/sshd` and add this line to your file 
+
+![image](https://github.com/user-attachments/assets/f4925049-e542-44d5-a4b2-5262ea1699c5)
+
+7. If there isn't a `/.ssh` folder then you have to make one using 
+
+`mkdir /home/${USER}/.ssh`
+
+8. Then move google_authenticatior to that folder with 
+
+`mv /home/${USER}/.google_authenticator /home/${USER}/.ssh/.google_authenticator`
+
+9. Then restart sshd with `sudo systemctl restart sshd`
+
+Lastly verify you can ssh into your VM using the code in the Google Authenticator 
+
+![image](https://github.com/user-attachments/assets/703942b0-f02f-4bdf-92cc-5756bdbb9263)
 
 
