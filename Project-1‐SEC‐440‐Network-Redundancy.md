@@ -139,6 +139,8 @@ set system name-server '10.0.17.2'
 
 ![image](https://github.com/user-attachments/assets/93fb48aa-c929-4710-a481-78370a196b21)
 
+* Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
+
 * Followed this guide to set up MFA for ssh 
 
 [How To Set Up Multi-Factor Authentication for SSH on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8)
@@ -148,9 +150,16 @@ set system name-server '10.0.17.2'
 2. `sudo yum install epel-release`
 3. `sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm`
 4. `sudo yum install google-authenticator qrencode-libs`
-5. `google-authenticator` A QR code will apear and you scan it with the app on your phone to add the device
+5. `google-authenticator` A QR code will apear and you scan it with the app on your phone to add the device. It will also ask you a series of setup questions to which you should answer: 
+
+![image](https://github.com/user-attachments/assets/ed953a56-4b12-48dd-8515-47cf7e383413)
+
+![image](https://github.com/user-attachments/assets/0015217e-83c7-49ef-bcfe-cfc74708062c)
+
+![image](https://github.com/user-attachments/assets/6c3be687-aa67-45f7-9a9b-45df276c1618)
+
+![image](https://github.com/user-attachments/assets/8c9a96c7-93ac-48e4-a77e-db2f912ef445)
 
 
 
 
-* Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
