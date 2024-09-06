@@ -143,4 +143,14 @@ set system name-server '10.0.17.2'
 
 [How To Set Up Multi-Factor Authentication for SSH on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8)
 
+* Commands are; 
+1. `sudo yum search epel`
+2. `sudo yum install epel-release`
+3. `sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm`
+4. `sudo yum install google-authenticator qrencode-libs`
+5. `google-authenticator` A QR code will apear and you scan it with the app on your phone to add the device
+
+
+
+
 * Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
