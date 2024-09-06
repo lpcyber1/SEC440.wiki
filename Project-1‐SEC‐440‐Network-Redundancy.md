@@ -141,7 +141,7 @@ set system name-server '10.0.17.2'
 
 * Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
 
-* Followed this guide to set up MFA for ssh 
+* Followed this guide to set up MFA for ssh and the other to make SEL
 
 [How To Set Up Multi-Factor Authentication for SSH on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8)
 
@@ -160,6 +160,6 @@ set system name-server '10.0.17.2'
 
 ![image](https://github.com/user-attachments/assets/8c9a96c7-93ac-48e4-a77e-db2f912ef445)
 
-
+6. Next run `nano /etc/pam.d/sshd` and add these lines to your file 
 
 
