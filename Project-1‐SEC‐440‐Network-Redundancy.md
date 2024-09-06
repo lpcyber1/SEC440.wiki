@@ -1,16 +1,12 @@
 # Requirements 
-Configure and Network the following systems; vyos01, vyos02, xubuntu-wan, xubuntu-lan, web01
-Redundant WAN and LAN
-
-The WAN interface on vyos1 and vyos2 should be redundant so that addressing a single IP address will route to whichever vyos router is currently active.
+* Configure and Network the following systems; vyos01, vyos02, xubuntu-wan, xubuntu-lan, web01
+* Redundant WAN and LAN
+* The WAN interface on vyos1 and vyos2 should be redundant so that addressing a single IP address will route to whichever vyos router is currently active.
 Your redundant WAN interface should be configured to port forward
 http to web01 on the LAN.
-
-ssh to web01 on the LAN, this should also be augmented with MFA and root SSH disabled.
-
-Your LAN based systems should also have a redundant default gateway of 10.0.5.1 where either of the two routers providing gateway services can be taken offline without an interruption in service.
-
-No vyos firewall zones or rules are required for Project 1.
+* ssh to web01 on the LAN, this should also be augmented with MFA and root SSH disabled.
+* Your LAN based systems should also have a redundant default gateway of 10.0.5.1 where either of the two routers providing gateway services can be taken offline without an interruption in service.
+* No vyos firewall zones or rules are required for Project 1.
 
 # Configuration
 
@@ -126,10 +122,25 @@ set system name-server '10.0.17.2'
 
 ## xubuntu-lan
 
-## xubuntu-wan
+![image](https://github.com/user-attachments/assets/430b4f8d-3c31-493d-a550-50bb34bbd293)
 
-* Network Configuration
+* Ran `ssh-keygen` and `ssh-copy-id` to web01
+* 
+
+## xubuntu-wan
 
 ![image](https://github.com/user-attachments/assets/a70eb32b-4077-49e8-b2ca-21a90adcebe0)
 
 ## web01
+
+![image](https://github.com/user-attachments/assets/8ef3363d-7120-4522-9d72-0b46ab6e85ae)
+
+* Set up a basic index.html page
+
+![image](https://github.com/user-attachments/assets/93fb48aa-c929-4710-a481-78370a196b21)
+
+* Followed this guide to set up MFA for ssh 
+
+[How To Set Up Multi-Factor Authentication for SSH on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8)
+
+* Ran `ssh-keygen` and `ssh-copy-id` to my xubuntu-lan system 
