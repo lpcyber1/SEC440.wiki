@@ -1,1 +1,3 @@
-Welcome to the SEC440 wiki!
+Welcome to my SEC440 wiki!
+
+[Project 1 - Network Redundancy](https://github.com/lpcyber1/SEC440/wiki/Project-1%E2%80%90SEC%E2%80%90440%E2%80%90Network-Redundancy)
