@@ -10,7 +10,7 @@ http to web01 on the LAN.
 
 # Deliverable
 
-
+[Project 1 - Network Redundancy](https://drive.google.com/file/d/1DtcCT2wxFYxHMS1gU-KaiOLunCLj3N5Z/view?usp=sharing)
 
 # Configuration
 
