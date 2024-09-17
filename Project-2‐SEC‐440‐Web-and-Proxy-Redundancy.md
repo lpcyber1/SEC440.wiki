@@ -26,7 +26,13 @@
 
 ## HA1 and HA2 Setup
 
+* HA1 Networking
 
+![image](https://github.com/user-attachments/assets/2a38c9e2-d595-41b1-8e4c-be927fc72f72)
+
+* HA2 Networking
+
+![image](https://github.com/user-attachments/assets/4056945d-d12b-47c0-a35f-f40657827e63)
 
 ## HAProxy Setup
 
