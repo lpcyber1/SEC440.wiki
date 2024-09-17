@@ -56,9 +56,19 @@
 
 * Install 
 
-* Config file
+![image](https://github.com/user-attachments/assets/ffba12cf-f2e2-4457-9665-5ba5819d29a9)
+
+* HA1 Config file
+
+![image](https://github.com/user-attachments/assets/a7df343d-86a9-414c-9e05-e0f93365942b)
+
+* HA2 Config File
+
+![image](https://github.com/user-attachments/assets/333d98ee-d53f-483f-9811-5730102b12f8)
 
 * Restart service
+
+![image](https://github.com/user-attachments/assets/c5f8e803-2cd3-4a86-a4b8-9fcd7a640930)
 
 ## NAT for OPT Setup
 
@@ -67,3 +77,7 @@
 ![image](https://github.com/user-attachments/assets/b3fd67e6-26e2-4847-b739-3c64337774a3)
 
 # Deliverables
+
+* Video for testing 
+
+
