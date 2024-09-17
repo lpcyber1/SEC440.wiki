@@ -38,9 +38,19 @@
 
 * Install
 
-* Config file
+![image](https://github.com/user-attachments/assets/00804f4c-97d4-4a04-a6c5-50f4e54c5a99)
+
+* Edit haproxy environment file
+
+![image](https://github.com/user-attachments/assets/48e36f73-2624-4a10-b676-38a7220c8f20)
+
+* Add these lines to the `/etc/haproxy/haproxy.cfg` on HA1 and HA2
+
+![image](https://github.com/user-attachments/assets/300217da-44b4-43f5-bc50-945a8b5a6f0a)
 
 * Restart service
+
+![image](https://github.com/user-attachments/assets/adcc512a-f867-4072-a2d8-b1ad98732e26)
 
 ## KeepAlived Setup
 
@@ -53,5 +63,7 @@
 ## NAT for OPT Setup
 
 * Change address for NAT destination rule on vyos01 and vyos02
+
+![image](https://github.com/user-attachments/assets/b3fd67e6-26e2-4847-b739-3c64337774a3)
 
 # Deliverables
