@@ -1,9 +1,9 @@
 # Project Plan
 1. Get networking set up for each VM (Web02, HA1, and HA2)
 2. Set up httpd on Web02 and create web page
-3. Set up DNS and NAT
-4. HAProxy Setup
-5. KeepAliveD for HAProxy
+3. HAProxy Setup
+4. KeepAlived for HAProxy
+5. Set up DNS and NAT
 6. Update/Config anything else in case of errors
 
 # VM Setup
@@ -49,5 +49,9 @@
 * Config file
 
 * Restart service
+
+## NAT for OPT Setup
+
+* Change address for NAT destination rule on vyos01 and vyos02
 
 # Deliverables
