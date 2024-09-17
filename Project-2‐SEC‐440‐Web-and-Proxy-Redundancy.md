@@ -36,9 +36,18 @@
 
 ## HAProxy Setup
 
+* Install
+
+* Config file
+
+* Restart service
 
 ## KeepAlived Setup
 
+* Install 
 
+* Config file
+
+* Restart service
 
 # Deliverables
