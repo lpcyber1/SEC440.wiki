@@ -79,5 +79,5 @@
 # Deliverables
 
 * Video for testing 
-
+[Project 2 - Web and Proxy Redundancy](https://drive.google.com/file/d/16ETFwo7Cphf6BQTypYlypaCQpgryPbY4/view?usp=sharing)
 
