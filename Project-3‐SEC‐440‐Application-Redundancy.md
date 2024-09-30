@@ -57,6 +57,10 @@
 
 ![image](https://github.com/user-attachments/assets/bc58522e-9188-441d-93f8-3fc0dde4277d)
 
+* To check if each have joined the galera cluster run
+
+![image](https://github.com/user-attachments/assets/a4b6e516-262e-4dfa-9eae-157592f137a0)
+
 ## Web Application Setup
 
 # Deliverables
