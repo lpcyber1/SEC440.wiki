@@ -103,9 +103,26 @@
 
 `sudo setsebool -P httpd_can_network_connect_db 1`
 
+* Configure wordpress to use the galera cluster by running `sudo cp /var/www/html/wp-config-sample.php /var/www/html/wp-config.php`
 
+* Edit the `wp-config.php` file accordingly on web01 and web02
+
+![image](https://github.com/user-attachments/assets/e7fcc722-5da9-487b-8751-0b1e60fe9d63)
+
+* Make sure to restart any services like httpd and haproxy to stage changes made
+
+* Finally head over to xubuntu-lan and browse to both your web01 and web02 IPs and finish the wordpress install in the web ui. You should end up at your dashboard after signing in
+
+![image](https://github.com/user-attachments/assets/0e586426-e5bd-43a6-9a03-b705fec05d4f)
 
 ## RSync Setup on Web01 
+* In order to synchronize wordpress content we will utilize `rsync` from Web01 to Web02
+
+* First install with `sudo dnf install rsync` if it isn't installed already
+
+* Then run `rsync -avz /var/www/html/wp-content/ liam@10.0.5.101:/var/www/html/wp-content/`
+
+* Run `crontab -e` and add `*/2 * * * * rsync -avz /var/www/html/wp-content/ liam@10.0.5.101:/var/www/html/wp-content/` to the file to run rsync every 2 minutes to keep files synchronized across wordpress
 
 # Deliverable
 * Link to video
