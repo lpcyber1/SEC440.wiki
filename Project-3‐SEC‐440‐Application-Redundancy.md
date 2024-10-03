@@ -124,5 +124,7 @@
 
 * Run `crontab -e` and add `*/2 * * * * rsync -avz /var/www/html/wp-content/ liam@10.0.5.101:/var/www/html/wp-content/` to the file to run rsync every 2 minutes to keep files synchronized across wordpress
 
+![image](https://github.com/user-attachments/assets/e1c2702c-8b21-4b55-a201-740dbecb54c0)
+
 # Deliverable
 * Link to video
