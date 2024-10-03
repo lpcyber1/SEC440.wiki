@@ -12,6 +12,11 @@
 
 ![image](https://github.com/user-attachments/assets/d49f102b-147d-4135-865b-9fe6602bd6f1)
 
+## HAProxy Setup
+* Edit your `/etc/haproxy/haproxy.cfg` to reflect the following to bind your galera cluster to a virtual IP
+
+![image](https://github.com/user-attachments/assets/07ec9eb5-81a3-4d6b-b49f-86cf11407090)
+
 ## MariaDB and Galera Setup
 * Following [MariaDB 10.6 : Install](https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=1) and [MariaDB 10.6 : Galera Cluster](https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=5)
 
@@ -61,6 +66,46 @@
 
 ![image](https://github.com/user-attachments/assets/a4b6e516-262e-4dfa-9eae-157592f137a0)
 
-## Web Application Setup
+## Wordpress Setup
+* Following this [guide](https://www.tecmint.com/install-wordpress-on-rocky-linux/) to install Wordpress to Web01 and Web02
 
-# Deliverables
+* First on Web01 and Web02 `sudo dnf install install php-gd php-soap php-intl php-mysqlnd php-pdo php-pecl-zip php-fpm php-opcache php-curl php-zip php-xmlrpc wget`
+
+* Head over to u1 (everything will sync to u2 and u3) and set up the wordpress user/database
+
+* As root, `mysql` then `CREATE DATABASE wordpress;` 
+
+* Create the wordpress user with `CREATE USER 'wordpress_user'@'10.0.5.%' IDENTIFIED BY 'password;` so anyone in the LAN can access
+
+* Also run this again to add a user for the OPT network `CREATE USER 'wordpress_user'@'10.0.6.%' IDENTIFIED BY 'password;`
+
+* Grant access with `GRANT ALL PRIVILEGES ON wordpress.* TO 'wordpress_user'@'10.0.5.%';`
+
+* Again for OPT `GRANT ALL PRIVILEGES ON wordpress.* TO 'wordpress_user'@'10.0.6.%';`
+
+* Finally `FLUSH PRIVILEGES;`
+
+* On Web01 and Web02 download the latest version with `cd /var/www/` and `wget https://wordpress.org/latest.tar.gz` then extract it with `sudo unzip latest.zip`
+
+* Move all of the wordpress files into the `html` directory with `sudo mv wordpress/* /var/www/html/`
+
+* Configure Apache for wordpress adding the following with `sudo nano /etc/httpd/conf.d/wordpress.conf`
+
+![image](https://github.com/user-attachments/assets/ebe5dfb5-813c-4c43-a38d-c29d68759d83)
+
+* Restart httpd with `sudo systemctl restart httpd` and enable it if you haven't already
+
+* Configure SELinux for wordpress with the following commands on web01 and web02
+
+`sudo semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html(/.*)?"`
+
+`sudo restorecon -Rv /var/www/html/`
+
+`sudo setsebool -P httpd_can_network_connect_db 1`
+
+
+
+## RSync Setup on Web01 
+
+# Deliverable
+* Link to video
