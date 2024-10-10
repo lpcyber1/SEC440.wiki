@@ -4,4 +4,4 @@
 
 ## DHCP Setup
 
-## Installing and Setting up Windows Admin Center os FS01
+## Installing and Setting up Windows Admin Center on FS01
