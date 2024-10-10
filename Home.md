@@ -8,4 +8,4 @@ Welcome to my SEC440 wiki!
 
 [Availability and Redundancy Security Reflection](https://github.com/lpcyber1/SEC440/wiki/Availability-and-Redundancy-Security-Reflection)
 
-[Windows-Admin-Center WAC]https://github.com/lpcyber1/SEC440/wiki/Windows-Admin-Center-(WAC)
+[Windows-Admin-Center WAC](https://github.com/lpcyber1/SEC440/wiki/Windows-Admin-Center-(WAC))
