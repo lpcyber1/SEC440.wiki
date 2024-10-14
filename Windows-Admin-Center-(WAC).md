@@ -47,12 +47,34 @@
 
 ![image](https://github.com/user-attachments/assets/f8efa08e-ff9d-4347-bba9-85c946b819c2)
 
+
+## Deliverables Setup
+* For deliverable 2 I browsed to the extensions tab in WAC on WKS1 and added the DNS and Active Directory extensions in settings. 
+
+![image](https://github.com/user-attachments/assets/ec877810-0c66-4488-8b9a-d3b27b314308)
+
+* For deliverable 4 I went into AD01 and made a new group policy rule setting the following:
+ 
+![image](https://github.com/user-attachments/assets/f625e6ae-fd79-4f67-b2e4-556180340eb9)
+
+![image](https://github.com/user-attachments/assets/a8052516-dcf2-48b7-adf4-85d1e3a59ce3)
+
+![image](https://github.com/user-attachments/assets/bd349694-61b6-455d-a993-03f4a9d71c83)
+* Then ran `gpudate /force`
 ## Deliverables
 * Deliverable 1. Screenshot similar to the one below, showing three of your windows systems.
 
+![image](https://github.com/user-attachments/assets/f6f67076-b679-4d68-86ca-ee123f9e9673)
+
 * Deliverable 2. Figure out how to add functionality to WAC that will allow us to manage AD and DNS Provide screenshots similar to the two below.
 
+![image](https://github.com/user-attachments/assets/fef1ead3-23d7-4b76-9308-b7686c2f3039)
+
+![image](https://github.com/user-attachments/assets/96a240d0-288e-4f77-ac58-4bbb151e5c66)
+
 * Deliverable 3. Figure out how to invoke a remote powershell session with AD01 (MGMT01 in screenshot)
+
+![image](https://github.com/user-attachments/assets/248aa4f3-1ff8-4bd4-99ec-40f5637fe8b2)
 
 * Deliverable 4: Figure out how to deal with this error for wks1 and demonstrate your success by using the Remote Desktop Feature within WAC.
 
