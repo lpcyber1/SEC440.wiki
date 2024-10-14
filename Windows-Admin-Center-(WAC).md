@@ -31,7 +31,22 @@
 ![image](https://github.com/user-attachments/assets/73a1e8db-e05a-40dc-bd82-c67fa04b689e)
 
 ## Installing and Setting up Windows Admin Center on FS01
-* Ran the command on the Microsoft website about WAC `
+* From WKS1 I browsed to the download page and downloaded the MSI for WAC. I used scp to send it over to FS01.
+
+![image](https://github.com/user-attachments/assets/fa6caec6-b67e-41f0-81e8-cf0e5f5b25b2)
+
+![image](https://github.com/user-attachments/assets/1408a2d4-9094-481f-bc33-c62b037f244c)
+
+* Ran the installer 
+
+![image](https://github.com/user-attachments/assets/4d0362aa-fe53-40fc-9d7f-295bc4429f5b)
+
+![image](https://github.com/user-attachments/assets/9f0a6652-459f-434b-a1f6-d2ebd9217418)
+
+* Browsed to it in WKS1. It prompts for a sign-in from the browser as well. So I signed in as my Domain Admin
+
+![image](https://github.com/user-attachments/assets/f8efa08e-ff9d-4347-bba9-85c946b819c2)
+
 ## Deliverables
 * Deliverable 1. Screenshot similar to the one below, showing three of your windows systems.
 
