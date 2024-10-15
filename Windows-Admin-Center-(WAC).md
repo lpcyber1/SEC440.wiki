@@ -85,3 +85,5 @@
 * Deliverable 4: Figure out how to deal with this error for wks1 and demonstrate your success by using the Remote Desktop Feature within WAC.
 
 ![image](https://github.com/user-attachments/assets/4b180505-79bf-4077-9d62-9923b2cf0285)
+
+* Deliverable 5. Tech Journal. Provide a link to the technical documentation required to complete this lab. Depending on how you do this, this could really be just 2-3 commands on fs01 and 2-3 commands on your workstation. No reflection is required on this lab however you should think about the implications of WAC versus traditional remote administration. Is it more secure or just more convenient? **I think WAC can be very useful but at the same time you are opening up more ports and services like WinRM to be exploited by threat actors for a more convenient experience.**
