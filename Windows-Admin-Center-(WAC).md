@@ -61,7 +61,12 @@
 ![image](https://github.com/user-attachments/assets/a8052516-dcf2-48b7-adf4-85d1e3a59ce3)
 
 ![image](https://github.com/user-attachments/assets/bd349694-61b6-455d-a993-03f4a9d71c83)
-* Then ran `gpudate /force`
+* Then ran `gpudate /force` and `winrm quickconfig` on WKS1
+
+* To set up RDP for WKS1 I allowed it in the WAC settings and 
+
+![image](https://github.com/user-attachments/assets/01675daa-59fa-4721-a3b9-af4d662d56a5)
+
 ## Deliverables
 * Deliverable 1. Screenshot similar to the one below, showing three of your windows systems.
 
@@ -79,3 +84,4 @@
 
 * Deliverable 4: Figure out how to deal with this error for wks1 and demonstrate your success by using the Remote Desktop Feature within WAC.
 
+![image](https://github.com/user-attachments/assets/4b180505-79bf-4077-9d62-9923b2cf0285)
