@@ -45,8 +45,9 @@
 
 * Browsed to it in WKS1. It prompts for a sign-in from the browser as well. So I signed in as my Domain Admin
 
-![image](https://github.com/user-attachments/assets/f8efa08e-ff9d-4347-bba9-85c946b819c2)
+![image](https://github.com/user-attachments/assets/1ede5025-cdf0-418c-8a35-c78ea5e223dd)
 
+![image](https://github.com/user-attachments/assets/f8efa08e-ff9d-4347-bba9-85c946b819c2)
 
 ## Deliverables Setup
 * For deliverable 2 I browsed to the extensions tab in WAC on WKS1 and added the DNS and Active Directory extensions in settings. 
