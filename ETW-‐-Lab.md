@@ -24,7 +24,15 @@
 ![image](https://github.com/user-attachments/assets/041a2966-a848-47f1-9921-a7464d38cc7e)
 
 ### Deliverable #9: You are required to find traces of usage in the mytrace1.etl for all of the following:
+![image](https://github.com/user-attachments/assets/3061cb97-89ca-46cf-ac09-7306c411fd39)
+
+![image](https://github.com/user-attachments/assets/99cd62d7-28a5-4fbc-b7e4-d09fd30131aa)
+
+![image](https://github.com/user-attachments/assets/4e19da79-817d-4f4a-911b-4fb155aca787)
 
 ### Deliverable #10: You are required to find PowerShell CmdLet traces of usage in the mytrace2.etl for all of the following:
+![image](https://github.com/user-attachments/assets/7be27bae-2cb9-44fb-8fcd-d5b709bb9453)
+
+![image](https://github.com/user-attachments/assets/b11dc724-37b5-45ad-84c1-980fca8cf00f)
 
 ### Deliverable #11: Use the methods and techniques that you have learned so far to analyze this file and find the following:
