@@ -59,9 +59,40 @@
 ![image](https://github.com/user-attachments/assets/3a1cf25a-5f42-4281-a876-82e9522f4bd2)
 
 ## Guided lab #4
-* 
+* Started lab
+![image](https://github.com/user-attachments/assets/a39b2f62-281c-41bb-b597-7866118ed73a)
 
+* No access
+![image](https://github.com/user-attachments/assets/67f6e4a9-e49b-4a6a-abf1-fd76b6d90992)
+
+* Found error and command to run 
+![image](https://github.com/user-attachments/assets/03b8e4f7-692b-4986-b6b0-9fdb40eb9749)
+
+* Set selinux properly to allow access
+![image](https://github.com/user-attachments/assets/77da1822-c081-4ed6-a088-a29810fa2cee)
+
+![image](https://github.com/user-attachments/assets/c2711790-b6e7-4a21-98f3-1ffdb7a66716)
+
+* Access 
+![image](https://github.com/user-attachments/assets/0fbe2b51-dd09-4cc4-a9e6-f59749eecdc8)
+
+![image](https://github.com/user-attachments/assets/f845df14-9428-4a86-b550-4a06c236ded2)
 
 ## Module Lab
+* Started lab, no permissions 
+![image](https://github.com/user-attachments/assets/1035864f-0f68-4e86-ad12-4c134dda7e34)
+
+* Finding reason, and latest instance of error with `less /var/log/messages` and searching for `sealert`
+![image](https://github.com/user-attachments/assets/fa403714-88ee-47c4-8304-631df7c6ba50)
+
+* Ran the proper commands to add access so httpd content can be served
+![image](https://github.com/user-attachments/assets/acdc74b6-bb7a-4edf-92a8-8dc5ff28ce24)
+
+* Have access
+![image](https://github.com/user-attachments/assets/33d34811-f425-4298-9fdf-5478c7cb30f0)
+
+* Grade 
+![image](https://github.com/user-attachments/assets/d288e448-b8b3-44fe-a739-82650d4968e8)
 
 ## Reflection
+* I feel like this was a great lab for many reasons. I haven't had many issues with selinux permissions or erros from it in general in previous classes. This was the first class where I had to change things with it so it is great experience to understand how to track down errors it could have through logs. I also got to see other selinux content outside of relation to this lab within my system specifically other settings related to it. So I have an idea of what selinux could hold in the future.
