@@ -36,3 +36,16 @@
 ![image](https://github.com/user-attachments/assets/b11dc724-37b5-45ad-84c1-980fca8cf00f)
 
 ### Deliverable #11: Use the methods and techniques that you have learned so far to analyze this file and find the following:
+
+What was the name of the process that loaded the suspicious DLL?
+
+![image](https://github.com/user-attachments/assets/ed2841ad-cd17-4d14-a64e-6187040e7ac5)
+
+What was the name of the DLL?
+
+![image](https://github.com/user-attachments/assets/3ce34e14-ba50-4195-893f-4daa19e5a735)
+
+Where is this Td from (file location)?
+
+![image](https://github.com/user-attachments/assets/8c01c639-66c3-40c5-871f-bcac5c6e5f9f)
+
